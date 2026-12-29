@@ -71,6 +71,7 @@ Thumbs.db
 
 ### Spring Boot ###
 spring-shell.log
+backend/logs.txt
 out/
 
 ### Database / dumps ###
